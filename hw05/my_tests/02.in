@@ -1,0 +1,9 @@
+2 4 2
+2
+PUT a AA
+PUT b BB
+COMMIT
+2
+CLONE b c
+PUT a CC
+COMMIT

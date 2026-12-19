@@ -1,0 +1,18 @@
+4 11 3
+3
+PUT rev2141 29D129D229D129D
+CLONE rev2141 snapshot
+PUT index 29D2
+COMMIT
+5
+PUT rev2141 29D229D229D
+PUT patch 329D3
+APPEND rev2141 patch
+DROP patch
+DROP snapshot
+COMMIT
+3
+CLONE rev2141 draft
+APPEND draft draft
+DROP rev2141
+ABORT

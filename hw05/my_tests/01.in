@@ -1,0 +1,9 @@
+3 9 2
+2
+PUT a ABCD
+PUT b ZZ
+COMMIT
+2
+CLONE a b
+APPEND b a
+COMMIT
