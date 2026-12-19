@@ -1,0 +1,8 @@
+5 2 1 1
+s 0 0
+stable 3 0
+useful 2 1 s
+unused 1 1 s
+result 1 2 useful stable
+s
+result

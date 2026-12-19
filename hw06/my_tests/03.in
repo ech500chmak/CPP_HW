@@ -1,0 +1,9 @@
+6 2 1 1
+s 0 0
+a 3 1 s
+b 2 1 s
+z 1 1 a
+c 1 1 b
+result 1 2 z c
+s
+result
